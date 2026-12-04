@@ -1,5 +1,5 @@
 [tools]
-hugo-extended = 'latest'
+hugo = 'latest'
 node = 'latest'
 go = 'latest'
 

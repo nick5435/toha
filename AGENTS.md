@@ -45,7 +45,7 @@ The live reference site and integration test bed for Toha is located at `~/Deskt
 ## Development Environment & Multi-Repo Architecture
 
 We use [Mise](https://mise.jdx.dev/) (`mise.toml`) for deterministic tooling and task management:
-- `hugo-extended` (`latest`)
+- `hugo` (`latest`)
 - `node` (`latest`)
 - `go` (`latest`)
 - Dart Sass (`brew install dart-sass`) for modern Sass module compilation.
